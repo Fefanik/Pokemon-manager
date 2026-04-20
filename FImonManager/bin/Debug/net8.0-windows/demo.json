@@ -1,0 +1,47 @@
+﻿[
+  {
+    "Name": "FFE",
+    "Type": "nature",
+    "Attack": 1,
+    "Hp": 1032,
+    "Speed": 15,
+    "Level": 30,
+    "Description": "Ve\u013Emi \u010Dasto sa vyskytuje v PC halle po\u010Das sku\u0161ky z MZI"
+  },
+  {
+    "Name": "Divo\u010D\u00E1k",
+    "Type": "nature",
+    "Attack": 50,
+    "Hp": 251,
+    "Speed": 10,
+    "Level": 50,
+    "Description": "Vyskytuje sa v speakupe na predn\u00E1\u0161kach IB111. Ve\u013Emi tr\u00E1pne."
+  },
+  {
+    "Name": "Lojz\u00EDk",
+    "Type": "nature",
+    "Attack": 226,
+    "Hp": 2000,
+    "Speed": 30,
+    "Level": 100,
+    "Description": "Potravu si h\u013Eada medzi \u0161tudentami v prvom semestri."
+  },
+  {
+    "Name": "Bilingv\u00E1lne Predna\u0161ky",
+    "Type": "toxic",
+    "Attack": 20,
+    "Hp": 400,
+    "Speed": 8,
+    "Level": 77,
+    "Description": "Ob\u013Euben\u00FD medzi slovakmi."
+  },
+  {
+    "Name": "ja",
+    "Type": "water",
+    "Attack": 5,
+    "Hp": 1,
+    "Speed": 1,
+    "Level": 2,
+    "Description": "super je"
+  }
+]

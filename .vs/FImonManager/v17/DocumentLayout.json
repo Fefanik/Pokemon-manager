@@ -1,0 +1,454 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|c:\\users\\stevk\\desktop\\c#\\fimonmanager\\fimonmanager\\fimondex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\fimondex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FImonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\jsonexport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FImonManager.csproj|solutionrelative:fimonmanager\\jsonexport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|c:\\users\\stevk\\desktop\\c#\\fimonmanager\\fimonmanager\\forms\\fimoneditorforms\\fimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\fimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\editfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\editfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\addfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\addfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimondexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimondexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimondexform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimondexform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\databaseacessclasses\\allfimontableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\databaseacessclasses\\allfimontableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\databaseacessclasses\\fimontypetableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\databaseacessclasses\\fimontypetableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\databaseacessclasses\\userfimonstableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\databaseacessclasses\\userfimonstableaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\databaseacessclasses\\databaseaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\databaseacessclasses\\databaseaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\addfimontypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\addfimontypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimondexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimondexform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FImonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\fimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FImonManager.csproj|solutionrelative:fimonmanager\\fimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\bin\\Debug\\net8.0-windows\\demo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FImonManager\\bin\\Debug\\net8.0-windows\\demo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\fimonmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\fimonmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\addfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\addfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\addfimontypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\addfimontypeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\addfimontypeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\addfimontypeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\editfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\editfimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\fimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\fimonform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\fimonmanager\\forms\\fimoneditorforms\\fimonform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD1D9D-FEE5-4A93-8FA1-1F3C037DCCF3}|FImonManager\\FimonManager.csproj|solutionrelative:fimonmanager\\forms\\fimoneditorforms\\fimonform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FimonForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T13:36:48.386Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JsonExport.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\JsonExport.cs",
+              "RelativeDocumentMoniker": "FImonManager\\JsonExport.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\JsonExport.cs",
+              "RelativeToolTip": "FImonManager\\JsonExport.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T17:04:41.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fimondex.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Fimondex.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Fimondex.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Fimondex.cs",
+              "RelativeToolTip": "FImonManager\\Fimondex.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwBMAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T17:04:37.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AllFimonTableAccess.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\AllFimonTableAccess.cs",
+              "RelativeDocumentMoniker": "FImonManager\\DatabaseAcessClasses\\AllFimonTableAccess.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\AllFimonTableAccess.cs",
+              "RelativeToolTip": "FImonManager\\DatabaseAcessClasses\\AllFimonTableAccess.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAzwBIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-13T16:54:11.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddFimonForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:03:09.507Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditFimonForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:13:45.429Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Program.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Program.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Program.cs",
+              "RelativeToolTip": "FImonManager\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T22:42:40.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\App.config",
+              "RelativeDocumentMoniker": "FImonManager\\App.config",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\App.config",
+              "RelativeToolTip": "FImonManager\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-05-13T16:44:04.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddFimonTypeForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAhwBsAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:15:35.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FimondexForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimondexForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimondexForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimondexForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FimondexForm.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAowDsAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:07:52.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FImondexForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FImondexForm.Designer.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FImondexForm.Designer.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FImondexForm.Designer.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FImondexForm.Designer.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAYwIwAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:05:33.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatabaseAccess.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\DatabaseAccess.cs",
+              "RelativeDocumentMoniker": "FImonManager\\DatabaseAcessClasses\\DatabaseAccess.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\DatabaseAccess.cs",
+              "RelativeToolTip": "FImonManager\\DatabaseAcessClasses\\DatabaseAccess.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T22:07:35.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserFimonsTableAccess.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\UserFimonsTableAccess.cs",
+              "RelativeDocumentMoniker": "FImonManager\\DatabaseAcessClasses\\UserFimonsTableAccess.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\UserFimonsTableAccess.cs",
+              "RelativeToolTip": "FImonManager\\DatabaseAcessClasses\\UserFimonsTableAccess.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T22:07:41.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FimonTypeTableAccess.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\FimonTypeTableAccess.cs",
+              "RelativeDocumentMoniker": "FImonManager\\DatabaseAcessClasses\\FimonTypeTableAccess.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\DatabaseAcessClasses\\FimonTypeTableAccess.cs",
+              "RelativeToolTip": "FImonManager\\DatabaseAcessClasses\\FimonTypeTableAccess.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T22:07:40.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:01:33.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Fimon.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Fimon.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Fimon.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Fimon.cs",
+              "RelativeToolTip": "FImonManager\\Fimon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T17:04:38.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddFimonTypeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\AddFimonTypeForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\AddFimonTypeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:01:27.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FimondexForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimondexForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimondexForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimondexForm.cs [Design]",
+              "RelativeToolTip": "FImonManager\\Forms\\FimondexForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:22:31.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "demo.json",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\bin\\Debug\\net8.0-windows\\demo.json",
+              "RelativeDocumentMoniker": "FImonManager\\bin\\Debug\\net8.0-windows\\demo.json",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\bin\\Debug\\net8.0-windows\\demo.json",
+              "RelativeToolTip": "FImonManager\\bin\\Debug\\net8.0-windows\\demo.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-05-10T21:38:14.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddFimonTypeForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.Designer.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\AddFimonTypeForm.Designer.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\AddFimonTypeForm.Designer.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\AddFimonTypeForm.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAIAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:15:33.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FimonManager.csproj",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\FimonManager.csproj",
+              "RelativeDocumentMoniker": "FImonManager\\FimonManager.csproj",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\FimonManager.csproj",
+              "RelativeToolTip": "FImonManager\\FimonManager.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-05-09T23:18:12.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddFimonForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\AddFimonForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:02:09.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\LoginForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T22:39:12.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditFimonForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\EditFimonForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:02:54.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FimonForm.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:02:14.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FimonForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.Designer.cs",
+              "RelativeDocumentMoniker": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.Designer.cs",
+              "ToolTip": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\Forms\\FimonEditorForms\\FimonForm.Designer.cs",
+              "RelativeToolTip": "FImonManager\\Forms\\FimonEditorForms\\FimonForm.Designer.cs",
+              "ViewState": "AQIAAI4AAAAAAAAAAAAYwKAAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:09:48.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

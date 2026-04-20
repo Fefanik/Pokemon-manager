@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0BOt6RbqQhl6NFe8nGPzl7H+pPC/Zx5bkall0zkZBnc7NkUs8V4G1g09+0N3bxl59TJa3iTicuQkt9Csiuugsw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\stevk\\Desktop\\C#\\FImonManager\\FImonManager\\FimonManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\stevk\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512",
+    "C:\\Users\\stevk\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.118\\stub.system.data.sqlite.core.netstandard.1.0.118.nupkg.sha512",
+    "C:\\Users\\stevk\\.nuget\\packages\\system.data.sqlite.core\\1.0.118\\system.data.sqlite.core.1.0.118.nupkg.sha512"
+  ],
+  "logs": []
+}
